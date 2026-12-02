@@ -263,8 +263,7 @@
         <div class="crumb">Kontakt</div>
         <h1>Kontakt</h1>
         <p>Du hast Fragen, bevor Du das erste Mal zu einem Meeting kommst? Für Fragen jeder Art sind wir erreichbar über …</p>
-        <p><b>Mail:</b> <a href="#" class="js-mail">[E-Mail der Gruppe]</a></p>
-        <div class="todo">Prototyp-Hinweis: Gruppen-Adresse eintragen. Sie wird im Code in Teilen gespeichert und erst im Browser zusammengesetzt – so finden Spam-Programme sie schwerer.</div>
+        <p><b>Mail:</b> <a href="#kontakt" class="js-mail">E-Mail-Adresse wird geladen …</a></p>
         <h2>EA Deutschland</h2>
         <p>Informationen zum Programm, Literatur und weitere Gruppen findest Du bei <a href="https://www.ea-selbsthilfe.net/" target="_blank" rel="noopener">ea-selbsthilfe.net</a>, der zentralen Internetpräsenz der deutschsprachigen EA.</p>
       </section>
@@ -278,7 +277,7 @@
         <p>EA-Gruppe München<br>Selbsthilfegruppe für emotionale Gesundheit (nicht eingetragene Gruppe)</p>
         <p>vertreten durch:<br>[Vorname Nachname]<br>[Straße Hausnummer]<br>[PLZ] München</p>
         <h3>Kontakt</h3>
-        <p>E-Mail: <a href="#" class="js-mail">[E-Mail der Gruppe]</a></p>
+        <p>E-Mail: <a href="#kontakt" class="js-mail">E-Mail-Adresse wird geladen …</a></p>
         <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
         <p>[Vorname Nachname], Anschrift wie oben</p>
         <h3>Hinweis zu Emotions Anonymous</h3>
@@ -295,13 +294,13 @@
         <p>Anonymität ist für uns ein Grundprinzip. Deshalb erheben wir auf dieser Website so wenige Daten wie möglich: Es gibt keine Cookies, kein Tracking, keine Analyse-Werkzeuge und keine eingebundenen Inhalte von Dritten. Schriften und Bilder werden direkt von unserem Server geladen.</p>
 
         <h3>1. Verantwortliche Stelle</h3>
-        <p>[Vorname Nachname] für die EA-Gruppe München, [Straße Hausnummer], [PLZ] München<br>E-Mail: <a href="#" class="js-mail">[E-Mail der Gruppe]</a></p>
+        <p>[Vorname Nachname] für die EA-Gruppe München, [Straße Hausnummer], [PLZ] München<br>E-Mail: <a href="#kontakt" class="js-mail">E-Mail-Adresse wird geladen …</a></p>
 
         <h3>2. Aufruf der Website (Server-Logfiles)</h3>
         <p>Beim Aufruf dieser Website verarbeitet unser Hosting-Anbieter [Name, Anschrift des Hosters] automatisch technische Daten, die Dein Browser übermittelt: IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Das ist nötig, um die Website sicher und stabil bereitzustellen. Rechtsgrundlage ist unser berechtigtes Interesse nach Art. 6 Abs. 1 lit. f DSGVO. Die Daten werden nach [7] Tagen gelöscht. Mit dem Hosting-Anbieter besteht ein Vertrag zur Auftragsverarbeitung nach Art. 28 DSGVO.</p>
 
         <h3>3. Kontakt per E-Mail</h3>
-        <p>Wenn Du uns schreibst, verwenden wir Deine E-Mail-Adresse und Deine Nachricht nur, um Dir zu antworten (Art. 6 Abs. 1 lit. b und f DSGVO). Wir geben sie nicht weiter und löschen sie, sobald Deine Anfrage erledigt ist.</p>
+        <p>Wenn Du uns schreibst, verwenden wir Deine E-Mail-Adresse und Deine Nachricht nur, um Dir zu antworten (Art. 6 Abs. 1 lit. b und f DSGVO). Wir geben sie nicht weiter und löschen sie, sobald Deine Anfrage erledigt ist. Unser E-Mail-Postfach wird von Google (Gmail) bereitgestellt, der Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland. Dabei können Daten auch in die USA übermittelt werden.</p>
         <p><b>Bitte beachte:</b> Du musst uns nichts über Deine Gesundheit oder Deine persönliche Situation schreiben. Ein Vorname oder ein anderer Name genügt. Wenn Du uns solche Angaben freiwillig mitteilst, verarbeiten wir sie ausschließlich zur Beantwortung Deiner Anfrage (Art. 9 Abs. 2 lit. a DSGVO). Normale E-Mails werden unverschlüsselt übertragen.</p>
 
         <h3>4. Online-Meetings über Zoom</h3>
@@ -326,7 +325,6 @@
         <h4>Online-Meeting</h4>
         <p style="margin:0 0 12px;font-size:14px">Unsere Online-Meetings finden über Zoom statt. Kamera und Klarname sind freiwillig.</p>
         <a class="btn btn-gold" href="https://us02web.zoom.us/j/86726519092?pwd=S1dnMmNBVTVpbGlqQ0dVYVVXSHVvUT09" target="_blank" rel="noopener">Zoom-Meeting beitreten</a>
-        <div class="todo">Offen: Zoom-Link öffentlich zeigen oder nur auf Anfrage?</div>
       </div>
       <div class="box">
         <h4>Emotions Anonymous Deutschland</h4>
@@ -356,7 +354,7 @@
   window.addEventListener("hashchange",show); show();
 
   /* ---------- E-Mail geschützt zusammensetzen ---------- */
-  const MAIL_USER="", MAIL_DOMAIN=""; // z. B. "kontakt", "ea-muenchen.de"
+  const MAIL_USER="ea.gruppe.muenchen", MAIL_DOMAIN="gmail.com"; // z. B. "kontakt", "ea-muenchen.de"
   if(MAIL_USER&&MAIL_DOMAIN){
     const m=MAIL_USER+"@"+MAIL_DOMAIN;
     document.querySelectorAll(".js-mail").forEach(a=>{a.textContent=m;a.href="mailto:"+m;});
